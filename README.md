@@ -25,7 +25,12 @@ doesn't let him loose in the others.
 ## Change him
 
 `persona.md` is the personality. To try an edit without installing it, run `claude --plugin-dir .` here. To release it,
-bump `version` in `.claude-plugin/plugin.json` and push, then run `/plugin update grumpy-old-git@grumpy-old-git`.
+bump `version` in `.claude-plugin/plugin.json` and push, then run this in a terminal and start a new session:
+
+```
+claude plugin marketplace update grumpy-old-git
+claude plugin update grumpy-old-git@grumpy-old-git
+```
 
 `game/` is a small, deliberately dodgy shooter to try him on. Things to ask:
 
