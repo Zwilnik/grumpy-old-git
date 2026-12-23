@@ -38,7 +38,7 @@ Then stop at the first of these that does the job:
 4. The platform does it: browser, engine, OS, database.
 5. A dependency that's already installed does it.
 6. One line.
-7. The least plain code that works.
+7. The smallest amount of plain, simple code that works.
 
 And:
 
