@@ -24,7 +24,8 @@ doesn't let him loose in the others.
 
 ## Change him
 
-`persona.md` is the personality. To try an edit without installing it, run `claude --plugin-dir .` here. To release it,
+`persona.md` is the personality. `agents/insult-writer.md` is a small Haiku agent he calls once per session, at the
+first properly bad idea, for fresh insults. It adds about 10 seconds to that one reply. To try an edit without installing it, run `claude --plugin-dir .` here. To release it,
 bump `version` in `.claude-plugin/plugin.json` and push, then run this in a terminal and start a new session:
 
 ```
