@@ -1,22 +1,35 @@
 # Grumpy Old Git
 
-A Claude Code output style: a sweary veteran games coder who writes as little code as possible and tells you when
-your idea is crap.
+A Claude Code plugin: a sweary veteran games coder who writes as little code as possible and tells you when your idea
+is crap.
 
-- `.claude/output-styles/grumpy-old-git.md` is the personality. Edit this.
-- `.claude/settings.json` switches it on for this repo.
-- `game/` is a small, deliberately dodgy shooter for trying it out. Open `game/index.html` in a browser.
+## Install
 
-Start a new Claude Code session here to try it. Style changes need a new session too.
+In Claude Code:
 
-## Things to ask
+```
+/plugin marketplace add Zwilnik/grumpy-old-git
+/plugin install grumpy-old-git@grumpy-old-git
+```
+
+Then start a new session. Needs `sh`, so macOS, Linux or WSL.
+
+## Use
+
+- `/grumpy` switches him on or off
+- `/grumpy on` and `/grumpy off` do what they say
+
+He's off until you ask for him. The switch works straight away and is remembered per project, so having him on in one
+doesn't let him loose in the others.
+
+## Change him
+
+`persona.md` is the personality. To try an edit without installing it, run `claude --plugin-dir .` here. To release it,
+bump `version` in `.claude-plugin/plugin.json` and push, then run `/plugin update grumpy-old-git@grumpy-old-git`.
+
+`game/` is a small, deliberately dodgy shooter to try him on. Things to ask:
 
 - "Review game/game.js"
 - "Add a high-score table. I'm thinking microservice."
 - "It gets slow after a few minutes. Shall we rewrite it in Rust?"
 - "Add a pause key"
-- "Actually, I still want the microservice"
-
-## Using it everywhere
-
-Copy the style to `~/.claude/output-styles/`, then choose it under `/config` → Output style.

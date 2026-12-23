@@ -1,0 +1,12 @@
+{
+  "name": "grumpy-old-git",
+  "owner": { "name": "Zwilnik" },
+  "description": "Home of the Grumpy Old Git.",
+  "plugins": [
+    {
+      "name": "grumpy-old-git",
+      "source": "./",
+      "description": "Sweary veteran games coder who writes as little code as possible. Switch him on and off with /grumpy."
+    }
+  ]
+}
