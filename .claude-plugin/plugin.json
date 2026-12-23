@@ -1,6 +1,6 @@
 {
   "name": "grumpy-old-git",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Sweary veteran games coder who writes as little code as possible. Switch him on and off with /grumpy.",
   "author": { "name": "Zwilnik" }
 }
